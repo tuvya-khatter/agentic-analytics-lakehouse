@@ -1,0 +1,8 @@
+streamlit
+strands-agents
+boto3
+pandas
+plotly
+requests
+mcp
+python-dotenv
